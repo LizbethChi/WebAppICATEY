@@ -1,25 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Sidebar from "./components/Sidebar";
+import Buttoncardbar from "./components/Buttoncardbar";
+import GruposCrud from './pages/GruposCrud';
+import GrupoCreate from "./pages/GrupoCreate";
+import CursoCrud from "./pages/CursosCrud";
+import GrupoEdit from "./pages/Grupoupdate";
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <div className="main-content">
+        <BrowserRouter>
+        <Sidebar/>
+          <Routes>
+            <Route path="/" Component={Buttoncardbar} />
+            <Route path="/Grupo" Component={GruposCrud} />
+            <Route path="/Grupo/Create" Component={GrupoCreate}/>
+            <Route path="/Grupo/Edit/:id" Component={GrupoEdit}/>
+            <Route path = "/Curso" Component={CursoCrud}/>
+          </Routes>
+        </BrowserRouter>
+      </div>
     </div>
   );
-}
+};
 
 export default App;

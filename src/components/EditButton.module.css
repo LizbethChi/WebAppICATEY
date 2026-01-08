@@ -1,0 +1,14 @@
+.editar
+{
+    width: 40px;
+    height: 40px;
+    background-color: #DBAF11;
+    border-radius: 10px;
+    padding: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+    border: none;
+}
+.editar:hover{
+    background-color: #ac740c;
+}

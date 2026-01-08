@@ -1,0 +1,14 @@
+.bar{
+    height: fit-content;
+    max-width: 80vw;
+    min-width: 20vw;
+    margin: 100px;
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.bar a{
+    text-decoration: none;
+    color: black;
+}

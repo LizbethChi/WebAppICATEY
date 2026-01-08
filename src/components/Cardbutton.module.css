@@ -1,0 +1,25 @@
+.button{
+    display: flex;
+    width: 15vw;
+    height: 38vh;
+    padding: 20px 20px 20px 20px;
+    margin: 30px;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    border-radius: 40px;
+    background: #FFF;
+    box-shadow: -5px 5px 10px 1px rgba(0, 0, 0, 0.562);
+}
+.button img {
+    width: 15vw;
+    height: 28vh;
+    border-radius: 20px;
+    display: block;
+}
+
+.button p
+{
+    margin: 10px;
+    font-size: 30px;
+}

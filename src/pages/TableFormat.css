@@ -1,0 +1,124 @@
+table {
+  width: 95%;
+  border-collapse: collapse;
+  margin: 25px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+}
+
+/* Estilos para las celdas del encabezado */
+th {
+  font-size: 20px;
+  background-color: #f2f2f2;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+/* Estilos para las celdas del cuerpo */
+td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+/* Estilos para la fila resaltada */
+tr.highlight {
+  background-color: #ffecb3;
+}
+
+#actions{
+  display: flex;
+  justify-content: space-around;
+}
+
+/* .filters{
+  display: flex;
+  width: 100vw;
+  justify-content: baseline;
+  align-content: flex-start;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+filter input {
+  padding: 8px;
+  font-size: 14px;
+  border: 101px solid #ccc;
+  border-radius: 20px;
+  margin-right: 10px;
+
+}
+
+.input-container button {
+  padding: 8px 16px;
+  margin-right: 40%;
+  font-size: 14px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.input-container button:hover {
+  background-color: #0056b3;
+}
+*/
+
+.back{
+  color: white;
+  background-color: #007bff;
+  width: auto;
+  border-radius: 50px;
+  font-size: 15px;
+  padding: 10px;
+  margin: 5px;
+  border: none;
+}
+.back:hover{
+  background-color: #0056b3;
+} 
+
+/* Estilo para el contenedor de la barra de filtros */
+.filters {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* Estilo para el contenedor de los inputs y el botón */
+.inputContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estilo para el input de búsqueda */
+.inputContainer input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+/* Estilo para el botón de búsqueda */
+.search {
+  padding: 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.add {
+  background-color: #28a745;
+}
